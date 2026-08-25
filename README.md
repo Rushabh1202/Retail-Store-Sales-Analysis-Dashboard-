@@ -59,10 +59,11 @@ The dashboard is structured into two analytical views:
 ---
 # 📸 Dashboard Preview
 
-![Retail Store Sales Dashboard]()
+![Retail Store Sales Dashboard](https://github.com/Rushabh1202/Retail-Store-Sales-Analysis-Dashboard-/blob/main/Screenshot/Retail%20Store%20Sales%20Analysis%20Dashboard%201.png)
+![Top 10 - Bottom 10 products](https://github.com/Rushabh1202/Retail-Store-Sales-Analysis-Dashboard-/blob/main/Screenshot/Retail%20Store%20Sales%20Analysis%20Dashboard%202.png)
 
 ## 👥 Project Team 
-* **Arya Bhalerao** – Data Modeling & Category Analytics
-* **Arya Dongarkar** – DAX Measure Formulation & KPI Implementation
-* **Vrushabh Kunkavalekar** – Product Performance & Trend Analysis
+* **Arya Bhalerao** – Data Collection
+* **Vrushabh Kunkavalekar** – Data cleaning,Data formatting & DAX Measure
+* **Arya Dongarkar** – Create Dashboard & KPI Implementation
 ```[cite: 2]
